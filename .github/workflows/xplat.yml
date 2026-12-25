@@ -2,6 +2,7 @@ name: Cross-platform Loom
 
 on:
   push:
+    branches-ignore: ['dot/hosted-lookup-linux-verification']
   pull_request:
   workflow_dispatch:
 

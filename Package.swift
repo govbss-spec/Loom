@@ -159,3 +159,13 @@ package.targets = package.targets.filter { portableTargets.contains($0.name) || 
     package.targets.append(.systemLibrary(name: "LoomZlib"))
     #endif
 }
+
+if portableOnly && ProcessInfo.processInfo.environment["DOT_HOSTED_BENCH"] == "1" {
+    package.products.append(.executable(name: "DotHostedLookupBench", targets: ["DotHostedLookupBench"]))
+    package.targets.append(.executableTarget(
+        name: "DotHostedLookupBench",
+        dependencies: ["LoomCompiler", "LoomCore", "LoomUI", "LoomNavigation"],
+        path: "Benchmarks/DotHostedLookupRepro",
+        sources: ["main.swift"]
+    ))
+}
