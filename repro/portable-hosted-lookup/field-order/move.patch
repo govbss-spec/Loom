@@ -1,0 +1,22 @@
+--- a/Sources/LoomUI/Portable/PortableLoomView.swift
++++ b/Sources/LoomUI/Portable/PortableLoomView.swift
+@@ -310,9 +310,6 @@
+     var mountedLayers: [LoomMountedLayer] = [] {
+         didSet { nextLayer = 0; searchedLayers = false; layerPositions = [:] }
+     }
+-    private var nextLayer = 0
+-    private var searchedLayers = false
+-    private var layerPositions: [ObjectIdentifier: Int] = [:]
+     weak var documentLayer: SimpleLayer?
+     private var slots: LoomNativeSlotRegistry?
+     private var mounted: [Element] = []
+@@ -1115,6 +1112,9 @@
+     }
+ 
+     private weak var declinedEvent: LoomInputEvent?
++    private var nextLayer = 0
++    private var searchedLayers = false
++    private var layerPositions: [ObjectIdentifier: Int] = [:]
+ 
+     func takesOffered(_ event: LoomInputEvent) -> Bool {
+         let isTaken = takesPointer(event)

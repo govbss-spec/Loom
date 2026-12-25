@@ -1,0 +1,59 @@
+split 96 blocks x 3 processes x 60 batches x 8 passes, all checks passed
+  elapsed before/submitted/moved: median  149.554   149.383   151.043  p95  249.191   228.136   246.132  p99  464.775   399.798   411.324
+    before -> submitted  median -0.11%  p95 -8.45%  95% interval [-20.42%, +5.95%]  median paired p95 -4.83%  p95 lower in 54/96
+    before -> moved  median +1.00%  p95 -1.23%  95% interval [-16.22%, +12.83%]  median paired p95 -1.07%  p95 lower in 49/96
+    submitted -> moved  median +1.11%  p95 +7.89%  95% interval [-7.68%, +22.50%]  median paired p95 +0.00%  p95 lower in 48/96
+    BSM p95  279.828   255.645   308.003   submitted -> moved +20.48%
+    BMS p95  248.904   202.735   244.913   submitted -> moved +20.80%
+    SBM p95  249.869   259.290   230.040   submitted -> moved -11.28%
+    SMB p95  229.669   220.257   235.918   submitted -> moved +7.11%
+    MBS p95  236.661   220.608   230.241   submitted -> moved +4.37%
+    MSB p95  271.035   219.243   234.753   submitted -> moved +7.07%
+  thread_cpu before/submitted/moved: median  149.648   149.533   151.145  p95  248.887   227.157   241.117  p99  450.437   396.962   404.009
+    before -> submitted  median -0.08%  p95 -8.73%  95% interval [-19.56%, +3.11%]  median paired p95 -4.97%  p95 lower in 56/96
+    before -> moved  median +1.00%  p95 -3.12%  95% interval [-15.66%, +9.18%]  median paired p95 -1.11%  p95 lower in 49/96
+    submitted -> moved  median +1.08%  p95 +6.15%  95% interval [-5.84%, +18.23%]  median paired p95 +0.23%  p95 lower in 47/96
+  update_phase before/submitted/moved: median  139.067   141.607   142.814  p95  230.717   216.458   232.099  p99  440.351   388.731   399.147
+    before -> submitted  median +1.83%  p95 -6.18%  95% interval [-17.70%, +7.62%]  median paired p95 -2.93%  p95 lower in 53/96
+    before -> moved  median +2.69%  p95 +0.60%  95% interval [-13.80%, +13.89%]  median paired p95 -0.91%  p95 lower in 49/96
+    submitted -> moved  median +0.85%  p95 +7.23%  95% interval [-7.40%, +20.19%]  median paired p95 +2.21%  p95 lower in 44/96
+    BSM p95  241.767   238.986   296.139   submitted -> moved +23.92%
+    BMS p95  231.817   189.111   231.142   submitted -> moved +22.23%
+    SBM p95  220.191   242.722   216.836   submitted -> moved -10.66%
+    SMB p95  216.278   208.722   219.468   submitted -> moved +5.15%
+    MBS p95  220.047   210.936   218.319   submitted -> moved +3.50%
+    MSB p95  250.571   205.673   218.848   submitted -> moved +6.41%
+  lookup_phase before/submitted/moved: median    9.127     7.015     7.003  p95   19.303    14.506    14.807  p99   37.218    28.526    32.662
+    before -> submitted  median -23.14%  p95 -24.85%  95% interval [-29.72%, -19.47%]  median paired p95 -30.26%  p95 lower in 78/96
+    before -> moved  median -23.27%  p95 -23.30%  95% interval [-27.99%, -17.58%]  median paired p95 -21.02%  p95 lower in 73/96
+    submitted -> moved  median -0.18%  p95 +2.07%  95% interval [-3.79%, +8.83%]  median paired p95 +2.19%  p95 lower in 45/96
+update 96 blocks x 3 processes x 60 batches x 8 passes, all checks passed
+  elapsed before/submitted/moved: median  142.251   140.768   140.169  p95  242.109   225.248   227.792  p99  404.685   410.566   392.199
+    before -> submitted  median -1.04%  p95 -6.96%  95% interval [-16.70%, +4.78%]  median paired p95 -0.92%  p95 lower in 51/96
+    before -> moved  median -1.46%  p95 -5.91%  95% interval [-15.77%, +6.98%]  median paired p95 -0.12%  p95 lower in 48/96
+    submitted -> moved  median -0.43%  p95 +1.13%  95% interval [-9.26%, +13.57%]  median paired p95 -2.16%  p95 lower in 52/96
+    BSM p95  193.696   219.164   199.951   submitted -> moved -8.77%
+    BMS p95  240.319   205.587   235.917   submitted -> moved +14.75%
+    SBM p95  238.428   225.395   226.464   submitted -> moved +0.47%
+    SMB p95  286.002   272.731   229.794   submitted -> moved -15.74%
+    MBS p95  235.082   204.298   238.456   submitted -> moved +16.72%
+    MSB p95  243.796   230.484   236.738   submitted -> moved +2.71%
+  thread_cpu before/submitted/moved: median  142.358   140.894   140.279  p95  237.057   225.464   227.813  p99  392.381   406.505   391.737
+    before -> submitted  median -1.03%  p95 -4.89%  95% interval [-14.44%, +5.89%]  median paired p95 -0.28%  p95 lower in 51/96
+    before -> moved  median -1.46%  p95 -3.90%  95% interval [-13.55%, +7.38%]  median paired p95 -0.12%  p95 lower in 48/96
+    submitted -> moved  median -0.44%  p95 +1.04%  95% interval [-9.12%, +12.24%]  median paired p95 -1.49%  p95 lower in 52/96
+ordered 96 blocks x 3 processes x 60 batches x 8 passes, all checks passed
+  elapsed before/submitted/moved: median  466.715    66.133    67.194  p95  683.244   108.562   109.142  p99 1000.654   230.872   237.939
+    before -> submitted  median -85.83%  p95 -84.11%  95% interval [-85.06%, -83.20%]  median paired p95 -84.11%  p95 lower in 96/96
+    before -> moved  median -85.60%  p95 -84.03%  95% interval [-84.94%, -82.93%]  median paired p95 -83.79%  p95 lower in 96/96
+    submitted -> moved  median +1.61%  p95 +0.53%  95% interval [-6.38%, +8.07%]  median paired p95 -0.26%  p95 lower in 48/96
+    BSM p95  707.880   101.021   103.224   submitted -> moved +2.18%
+    BMS p95  712.476   112.687   115.530   submitted -> moved +2.52%
+    SBM p95  686.242   107.539   114.942   submitted -> moved +6.88%
+    SMB p95  677.785   121.711   116.893   submitted -> moved -3.96%
+    MBS p95  671.618   102.823   102.586   submitted -> moved -0.23%
+    MSB p95  635.361   109.589   103.716   submitted -> moved -5.36%
+  thread_cpu before/submitted/moved: median  467.002    66.218    67.269  p95  675.947   108.764   109.075  p99  929.482   230.128   228.113
+    before -> submitted  median -85.82%  p95 -83.91%  95% interval [-84.82%, -83.02%]  median paired p95 -84.07%  p95 lower in 96/96
+    before -> moved  median -85.60%  p95 -83.86%  95% interval [-84.72%, -82.77%]  median paired p95 -83.76%  p95 lower in 95/96
+    submitted -> moved  median +1.59%  p95 +0.29%  95% interval [-6.44%, +8.00%]  median paired p95 +0.09%  p95 lower in 47/96

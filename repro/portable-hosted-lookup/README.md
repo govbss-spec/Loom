@@ -28,6 +28,8 @@ At 1,024 rows, the combined median for ordered queries fell from 462.84 to 67.57
 
 A [separate timing study](split/README.md) measured the update and query phases of the 128-row half-hosted workload. In 128 pairs, update p95 increased from 204.60 to 239.04 µs and lookup p95 fell from 17.78 to 14.71 µs. The combined p95 of this instrumented workload increased by 14.2%. Its raw samples, analysis and build commands are in the same directory.
 
+A [balanced three-way comparison](field-order/README.md) then reused the same two binaries and tested a change to field order. In this series the combined p95 of the existing patch fell 8.4% relative to baseline, with a paired 95% interval from −20.4% to +6.0%. The alternative field order improved this p95 in 48 of 96 blocks relative to the patch and was discarded. Ordered lookups at 1,024 rows improved in all 96 blocks.
+
 ## Run both revisions
 
 The recorded runs used Swift 6.3.3 with SwiftPM, Release batch compilation without whole-module optimization and `swiftc -O` for both harnesses. Use Git, Bash, Python, `taskset` and zlib development headers. Choose an available CPU if CPU 4 is unavailable. Each run writes to a new directory.
