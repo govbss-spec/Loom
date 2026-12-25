@@ -1,0 +1,212 @@
+[
+  {
+    "variant": "baseline",
+    "rep": -1,
+    "focused": false,
+    "smoke": true,
+    "instructions": 44171814952
+  },
+  {
+    "variant": "candidate",
+    "rep": -1,
+    "focused": false,
+    "smoke": true,
+    "instructions": 6934439826
+  },
+  {
+    "variant": "baseline",
+    "rep": 0,
+    "focused": false,
+    "smoke": false,
+    "instructions": 373249396097
+  },
+  {
+    "variant": "candidate",
+    "rep": 0,
+    "focused": false,
+    "smoke": false,
+    "instructions": 47042305638
+  },
+  {
+    "variant": "candidate",
+    "rep": 1,
+    "focused": false,
+    "smoke": false,
+    "instructions": 47174950856
+  },
+  {
+    "variant": "baseline",
+    "rep": 1,
+    "focused": false,
+    "smoke": false,
+    "instructions": 372899661996
+  },
+  {
+    "variant": "baseline",
+    "rep": 2,
+    "focused": false,
+    "smoke": false,
+    "instructions": 372634297329
+  },
+  {
+    "variant": "candidate",
+    "rep": 2,
+    "focused": false,
+    "smoke": false,
+    "instructions": 47051605620
+  },
+  {
+    "variant": "candidate",
+    "rep": 3,
+    "focused": false,
+    "smoke": false,
+    "instructions": 47039902389
+  },
+  {
+    "variant": "baseline",
+    "rep": 3,
+    "focused": false,
+    "smoke": false,
+    "instructions": 372917242243
+  },
+  {
+    "variant": "baseline",
+    "rep": 4,
+    "focused": false,
+    "smoke": false,
+    "instructions": 372982551589
+  },
+  {
+    "variant": "candidate",
+    "rep": 4,
+    "focused": false,
+    "smoke": false,
+    "instructions": 47037624753
+  },
+  {
+    "variant": "candidate",
+    "rep": 5,
+    "focused": false,
+    "smoke": false,
+    "instructions": 47072821470
+  },
+  {
+    "variant": "baseline",
+    "rep": 5,
+    "focused": false,
+    "smoke": false,
+    "instructions": 374027637110
+  },
+  {
+    "variant": "baseline",
+    "rep": 0,
+    "focused": true,
+    "smoke": false,
+    "instructions": 959753483
+  },
+  {
+    "variant": "candidate",
+    "rep": 0,
+    "focused": true,
+    "smoke": false,
+    "instructions": 419609310
+  },
+  {
+    "variant": "candidate",
+    "rep": 1,
+    "focused": true,
+    "smoke": false,
+    "instructions": 385399972
+  },
+  {
+    "variant": "baseline",
+    "rep": 1,
+    "focused": true,
+    "smoke": false,
+    "instructions": 954199307
+  },
+  {
+    "variant": "baseline",
+    "rep": 2,
+    "focused": true,
+    "smoke": false,
+    "instructions": 953676404
+  },
+  {
+    "variant": "candidate",
+    "rep": 2,
+    "focused": true,
+    "smoke": false,
+    "instructions": 387788987
+  },
+  {
+    "variant": "candidate",
+    "rep": 3,
+    "focused": true,
+    "smoke": false,
+    "instructions": 393463304
+  },
+  {
+    "variant": "baseline",
+    "rep": 3,
+    "focused": true,
+    "smoke": false,
+    "instructions": 951743346
+  },
+  {
+    "variant": "baseline",
+    "rep": 4,
+    "focused": true,
+    "smoke": false,
+    "instructions": 955331670
+  },
+  {
+    "variant": "candidate",
+    "rep": 4,
+    "focused": true,
+    "smoke": false,
+    "instructions": 383331725
+  },
+  {
+    "variant": "candidate",
+    "rep": 5,
+    "focused": true,
+    "smoke": false,
+    "instructions": 386073952
+  },
+  {
+    "variant": "baseline",
+    "rep": 5,
+    "focused": true,
+    "smoke": false,
+    "instructions": 953227447
+  },
+  {
+    "variant": "baseline",
+    "rep": 6,
+    "focused": true,
+    "smoke": false,
+    "instructions": 955570993
+  },
+  {
+    "variant": "candidate",
+    "rep": 6,
+    "focused": true,
+    "smoke": false,
+    "instructions": 385871983
+  },
+  {
+    "variant": "candidate",
+    "rep": 7,
+    "focused": true,
+    "smoke": false,
+    "instructions": 386287914
+  },
+  {
+    "variant": "baseline",
+    "rep": 7,
+    "focused": true,
+    "smoke": false,
+    "instructions": 953617763
+  }
+]

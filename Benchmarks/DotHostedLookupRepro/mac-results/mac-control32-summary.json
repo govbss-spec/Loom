@@ -1,0 +1,29 @@
+[
+  {
+    "case": "32-half-ordered-lookup-single",
+    "pairs": 12,
+    "p50_base_us": 67.3568125,
+    "p50_candidate_us": 67.065125,
+    "p95_base_us": 126.177125,
+    "p95_candidate_us": 132.2421875,
+    "p95_wins": 5
+  },
+  {
+    "case": "32-half-scrambled-lookup-steady",
+    "pairs": 12,
+    "p50_base_us": 18.662109375,
+    "p50_candidate_us": 18.6552734375,
+    "p95_base_us": 23.26301953125,
+    "p95_candidate_us": 24.529296875,
+    "p95_wins": 3
+  },
+  {
+    "case": "32-half-scrambled-update-steady",
+    "pairs": 12,
+    "p50_base_us": 32.09896875,
+    "p50_candidate_us": 32.16665625,
+    "p95_base_us": 57.69659375,
+    "p95_candidate_us": 59.8984375,
+    "p95_wins": 4
+  }
+]

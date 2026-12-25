@@ -1,0 +1,122 @@
+[
+  {
+    "variant": "baseline",
+    "rep": 0,
+    "instructions": 2777247496
+  },
+  {
+    "variant": "candidate",
+    "rep": 0,
+    "instructions": 2777446439
+  },
+  {
+    "variant": "candidate",
+    "rep": 1,
+    "instructions": 2751260631
+  },
+  {
+    "variant": "baseline",
+    "rep": 1,
+    "instructions": 2740655726
+  },
+  {
+    "variant": "baseline",
+    "rep": 2,
+    "instructions": 2739237728
+  },
+  {
+    "variant": "candidate",
+    "rep": 2,
+    "instructions": 2743949025
+  },
+  {
+    "variant": "candidate",
+    "rep": 3,
+    "instructions": 2746795467
+  },
+  {
+    "variant": "baseline",
+    "rep": 3,
+    "instructions": 2739112989
+  },
+  {
+    "variant": "baseline",
+    "rep": 4,
+    "instructions": 2741250195
+  },
+  {
+    "variant": "candidate",
+    "rep": 4,
+    "instructions": 2748689026
+  },
+  {
+    "variant": "candidate",
+    "rep": 5,
+    "instructions": 2751163432
+  },
+  {
+    "variant": "baseline",
+    "rep": 5,
+    "instructions": 2743457815
+  },
+  {
+    "variant": "baseline",
+    "rep": 6,
+    "instructions": 2742064361
+  },
+  {
+    "variant": "candidate",
+    "rep": 6,
+    "instructions": 2747696019
+  },
+  {
+    "variant": "candidate",
+    "rep": 7,
+    "instructions": 2742890651
+  },
+  {
+    "variant": "baseline",
+    "rep": 7,
+    "instructions": 2739748128
+  },
+  {
+    "variant": "baseline",
+    "rep": 8,
+    "instructions": 2742522400
+  },
+  {
+    "variant": "candidate",
+    "rep": 8,
+    "instructions": 2750052895
+  },
+  {
+    "variant": "candidate",
+    "rep": 9,
+    "instructions": 2745273172
+  },
+  {
+    "variant": "baseline",
+    "rep": 9,
+    "instructions": 2740205510
+  },
+  {
+    "variant": "baseline",
+    "rep": 10,
+    "instructions": 2740549314
+  },
+  {
+    "variant": "candidate",
+    "rep": 10,
+    "instructions": 2744884792
+  },
+  {
+    "variant": "candidate",
+    "rep": 11,
+    "instructions": 2752926325
+  },
+  {
+    "variant": "baseline",
+    "rep": 11,
+    "instructions": 2745452037
+  }
+]
