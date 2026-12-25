@@ -941,7 +941,13 @@ public final class LoomView: LoomHostView, LoomRuntimeDelegate, LoomDocumentHost
 
     public func hostsContent(of element: Element) -> Bool {
         if nativeView(for: element) != nil { return true }
-        if mountedLayers.count <= 16 { return hasMountedLayer(for: element) }
+        if mountedLayers.count <= 32 {
+            return mountedLayers.contains { $0.element === element && $0.isCurrent }
+        }
+        return indexedMountedLayer(for: element)
+    }
+
+    private func indexedMountedLayer(for element: Element) -> Bool {
         let positions: [ObjectIdentifier: Int]
         switch hostedLayerLookup {
         case .unused:

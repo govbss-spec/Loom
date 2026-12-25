@@ -2,7 +2,7 @@ name: Hosted layer lookup Linux verification
 
 on:
   push:
-    branches: [dot/hosted-lookup-linux-verification]
+    branches: [dot/hosted-lookup-linux-v2]
 
 permissions:
   contents: read
@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - name: Import Swift signing keys
         run: curl --fail --silent --show-error --location --compressed https://www.swift.org/keys/all-keys.asc | gpg --batch --import -

@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 base=aee0f2dc779e8b875625a5560fb0f5f337f9317a
-[ "$(git rev-parse HEAD^)" = "$base" ]
+git merge-base --is-ancestor "$base" HEAD
 dest="$PWD/Benchmarks/DotHostedLookupRepro/results"
 mkdir -p "$dest"
 swift --version | tee "$dest/swift-version.txt"
