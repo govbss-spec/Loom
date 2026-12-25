@@ -28,7 +28,7 @@ The combined run and update-only control used fixed IDs 0–127 and hosted even 
 
 ## Reproduce
 
-Use `python3 analyze.py` with the three compressed CSV files to recompute `results.log`. To rebuild, first follow the [split benchmark instructions](../split/README.md) through its build step. Keep that folder’s generated `.local` directory and `LOOM_ROOT` setting. From this folder run the following in order.
+The offset inspection script requires Python 3.9 or newer and GNU `readelf` from binutils. Use `python3 analyze.py` with the three compressed CSV files to recompute `results.log`. To rebuild, first follow the [split benchmark instructions](../split/README.md) through its build step. Keep that folder’s generated `.local` directory and `LOOM_ROOT` setting. From this folder run the following in order.
 
 ```sh
 bash build.sh

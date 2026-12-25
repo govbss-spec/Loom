@@ -1,0 +1,19 @@
+Allocated bytes per view relative to populated. Median [min, max] of six fresh processes.
+A single value means every observation was identical.
+allocator layers views version,ordered,first_mismatch,scrambled,repeat,reset,reordered,rebuilt,reset_again,finished
+single_arena 16 8 before,0,0,0,0,0,0,0,0,0
+single_arena 16 8 submitted,0,0,0,0,0,0,0,0,0
+single_arena 17 8 before,0,0,0,0,-4,-4,-4,-4,-4
+single_arena 17 8 submitted,0,0,592,592,-6,-6,586,-6,-6
+single_arena 128 1 before,0,0,0,0,16,16,16,16,16
+single_arena 128 1 submitted,0,0,4208,4208,16,16,4224,16,16
+single_arena 128 8 before,0,0,0,0,0,0,0,0,0
+single_arena 128 8 submitted,0,0,4208,4208,0,0,4208,0,0
+single_arena 1024 1 before,0,0,0,0,0,0,0,0,0
+single_arena 1024 1 submitted,0,0,33104,33104,0,0,33104,0,0
+single_arena 1024 4 before,0,0,0,0,0,0,0,0,0
+single_arena 1024 4 submitted,0,0,33104,33104,0,0,33104,0,0
+default 128 8 before,0,0,0,0,0,0,0,0,0
+default 128 8 submitted,0,0,4208,4208,0,0,4208,0,0
+default 1024 4 before,0,0,0,0,0,0,0,0,0
+default 1024 4 submitted,0,0,33104,33104,0,0,33104,0,0

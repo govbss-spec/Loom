@@ -1,0 +1,3 @@
+before: swift_allocObject 0xc98, swift_deallocClassInstance 0xc98, 3224 bytes
+submitted: swift_allocObject 0xcb0, swift_deallocClassInstance 0xcb0, 3248 bytes
+Requested size change per LoomView: +24 bytes

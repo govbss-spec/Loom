@@ -1,0 +1,6 @@
+before 960 batches, 8601600 hits
+submitted 960 batches, 8601600 hits
+median us per sweep, pooled batches: 5.6293 -> 4.3528, ratio 1.293, delta -22.68%
+paired median ratio 1.293, range 1.209 to 1.437, faster in 16/16
+p95 us per sweep, pooled batches: 7.5661 -> 6.0343, ratio 1.254, delta -20.24%
+paired median ratio 1.247, range 0.347 to 4.047, faster in 12/16

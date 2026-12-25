@@ -30,6 +30,14 @@ A [separate timing study](split/README.md) measured the update and query phases 
 
 A [balanced three-way comparison](field-order/README.md) then reused the same two binaries and tested a change to field order. In this series the combined p95 of the existing patch fell 8.4% relative to baseline, with a paired 95% interval from −20.4% to +6.0%. The alternative field order improved this p95 in 48 of 96 blocks relative to the patch and was discarded. Ordered lookups at 1,024 rows improved in all 96 blocks.
 
+## Sticker grid from the packaged desktop app
+
+The [sticker-grid replay](sticker-scene/README.md) used the order in which the Linux package first visited 70 distinct media tiles for the seeded scene. Replaying those 70 warm lookups with all 100 mounted media elements hosted reduced the median from 5.63 to 4.35 µs in 16 alternating pairs. The CLI renders fallback pictures and omits the embedded view callback. The timing measures the separate lookup replay.
+
+## Retained memory
+
+In a [separate Linux allocation probe](memory/README.md), scrambled queries retained 4,208 additional bytes per populated view at 128 layers and 33,104 bytes at 1,024 layers. Ordered queries added zero bytes after setup. Repeated lookups added no more, and replacing the mounted list released the index in the multi-view controls. After setup we measure retained glibc allocator bytes. The fixed Swift allocation request for one view also grew by 24 bytes (3,224 → 3,248), independent of lookup order.
+
 ## Run both revisions
 
 The recorded runs used Swift 6.3.3 with SwiftPM, Release batch compilation without whole-module optimization and `swiftc -O` for both harnesses. Use Git, Bash, Python, `taskset` and zlib development headers. Choose an available CPU if CPU 4 is unavailable. Each run writes to a new directory.

@@ -1,0 +1,49 @@
+diff --git a/Sources/LoomUI/Portable/PortableLoomView.swift b/Sources/LoomUI/Portable/PortableLoomView.swift
+index 9ff1013..c416b72 100644
+--- a/Sources/LoomUI/Portable/PortableLoomView.swift
++++ b/Sources/LoomUI/Portable/PortableLoomView.swift
+@@ -307,7 +307,12 @@ public final class LoomView: LoomHostView, LoomRuntimeDelegate, LoomDocumentHost
+     public var hostedLayers: LoomHostedLayerFactory? { didSet { unmountHostedLayers(); mountMedia() } }
+     public var hostedLayerFilter: LoomHostedLayerFilter? { didSet { if hostedLayers != nil { mountMedia() } } }
+     public var playsHostedLayers = true { didSet { if playsHostedLayers != oldValue { syncHostedPlayback() } } }
+-    var mountedLayers: [LoomMountedLayer] = []
++    var mountedLayers: [LoomMountedLayer] = [] {
++        didSet { nextLayer = 0; searchedLayers = false; layerPositions = [:] }
++    }
++    private var nextLayer = 0
++    private var searchedLayers = false
++    private var layerPositions: [ObjectIdentifier: Int] = [:]
+     weak var documentLayer: SimpleLayer?
+     private var slots: LoomNativeSlotRegistry?
+     private var mounted: [Element] = []
+@@ -901,7 +906,29 @@ public final class LoomView: LoomHostView, LoomRuntimeDelegate, LoomDocumentHost
+     public func nativeView(for element: Element) -> LoomHostView? { slots?.host(of: element)?.hostView }
+ 
+     public func hostsContent(of element: Element) -> Bool {
+-        nativeView(for: element) != nil || mountedLayers.contains { $0.element === element && $0.isCurrent }
++        if nativeView(for: element) != nil { return true }
++        guard !mountedLayers.isEmpty else { return false }
++        if mountedLayers[nextLayer].element !== element {
++            guard let index = findLayer(for: element) else { return false }
++            nextLayer = index
++        }
++        let layer = mountedLayers[nextLayer]
++        nextLayer = nextLayer + 1 == mountedLayers.count ? 0 : nextLayer + 1
++        return layer.isCurrent
++    }
++
++    private func findLayer(for element: Element) -> Int? {
++        if mountedLayers.count <= 16 || !searchedLayers {
++            searchedLayers = true
++            return mountedLayers.firstIndex { $0.element === element }
++        }
++        if layerPositions.isEmpty {
++            let layers = mountedLayers
++            var positions = [ObjectIdentifier: Int](minimumCapacity: layers.count)
++            for index in layers.indices { positions[ObjectIdentifier(layers[index].element)] = index }
++            layerPositions = positions
++        }
++        return layerPositions[ObjectIdentifier(element)]
+     }
+ 
+     @discardableResult
