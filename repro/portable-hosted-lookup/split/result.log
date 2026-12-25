@@ -1,0 +1,25 @@
+128 alternating pairs, 7680 batches of eight per side. All 122880 per-pass hit counts matched.
+Microseconds per pass. Effects are relative differences of the indicated pooled percentiles.
+update     median  135.682 ->  138.848 (+2.33%)  p95  204.596 ->  239.037 (+16.83%)  95% paired bootstrap [+4.08%, +30.02%]  p99 386.056 -> 475.815  p95 lower in 44/128 pairs
+  AB p95 213.61 -> 229.14 (+7.27%)
+  BA p95 199.47 -> 255.54 (+28.11%)
+lookup     median    9.015 ->    6.978 (-22.59%)  p95   17.784 ->   14.711 (-17.28%)  95% paired bootstrap [-22.39%, -12.20%]  p99 34.672 -> 33.576  p95 lower in 87/128 pairs
+  AB p95 18.36 -> 15.32 (-16.52%)
+  BA p95 17.24 -> 14.20 (-17.67%)
+elapsed    median  145.946 ->  146.929 (+0.67%)  p95  221.898 ->  253.297 (+14.15%)  95% paired bootstrap [+2.43%, +26.16%]  p99 397.431 -> 494.777  p95 lower in 50/128 pairs
+  AB p95 232.37 -> 242.33 (+4.29%)
+  BA p95 214.55 -> 267.42 (+24.64%)
+threadCPU  median  146.053 ->  147.043 (+0.68%)  p95  219.394 ->  248.215 (+13.14%)  95% paired bootstrap [+2.65%, +23.80%]  p99 396.111 -> 463.784  p95 lower in 49/128 pairs
+  AB p95 227.14 -> 238.33 (+4.92%)
+  BA p95 214.65 -> 266.41 (+24.11%)
+gaps       median    0.039 ->    0.036 (-6.45%)  p95    0.853 ->    0.938 (+9.99%)  95% paired bootstrap [-10.63%, +38.12%]  p99 2.613 -> 3.003  p95 lower in 75/128 pairs
+before overlap with slowest 384 elapsed batches 356 74 21 373 (update, lookup, gaps, cpu)
+  aggregate wall breakdown of slowest 384 elapsed batches (93.07%, 6.85%, 0.08%)
+  avg per pass in slowest 384 elapsed batches (total, update, lookup, gaps, cpu) 353.092 328.63 24.172 0.29 335.147
+  batches >236.13 us, >375.82 us: 321 108
+  wall minus thread CPU, median/p95 (us): [-0.105375 -0.043125]
+submitted overlap with slowest 384 elapsed batches 365 65 27 367 (update, lookup, gaps, cpu)
+  aggregate wall breakdown of slowest 384 elapsed batches (93.33%, 6.34%, 0.33%)
+  avg per pass in slowest 384 elapsed batches (total, update, lookup, gaps, cpu) 507.32 473.48 32.146 1.694 454.576
+  batches >236.13 us, >375.82 us: 471 181
+  wall minus thread CPU, median/p95 (us): [-0.109   -0.04075]
